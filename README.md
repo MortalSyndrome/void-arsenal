@@ -30,8 +30,6 @@
 ---
 <img src="./b1.png" alt="void-arsenal banner" width="auto" height="auto" />
 
-## 🎯 Mission Briefing
-
 **`void-arsenal`** is a personal, unofficial package repository for **Void Linux**. It houses custom build templates (`srcpkgs`) and compiled `.xbps` binaries for software that cannot be merged into the official `void-packages` tree due to upstream packaging policies (such as pre-compiled binaries, `.NET` self-contained builds, or missing build SDKs).
 
 * ⚡ **Native XBPS Integration:** Installs, upgrades, and removes cleanly via `xbps-install` and `xbps-remove`.
@@ -40,7 +38,6 @@
 
 ---
 <img src="./b26.png" alt="void-arsenal banner" width="auto" height="auto" />
-## 🚀 Quick Deployment (Add Repository)
 
 Equip your Void Linux system with this repository to install and update packages directly via `xbps`:
 

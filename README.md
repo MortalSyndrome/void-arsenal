@@ -53,7 +53,7 @@ sudo xbps-install -S
 
 ---
 
-## 🗄️ The Armory (Available Packages)
+<img src="./B3.png" alt="void-arsenal banner" width="auto" height="auto" />
 
 | Package (`pkgname`) | Version | Arch | Description | Status |
 | :--- | :---: | :---: | :--- | :---: |

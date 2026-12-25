@@ -39,7 +39,7 @@
 * 📦 **Ready to Deploy:** Install directly from the remote release repository or build locally from source templates.
 
 ---
-<img src="./b1.png" alt="void-arsenal banner" width="auto" height="auto" />
+<img src="./b26.png" alt="void-arsenal banner" width="auto" height="auto" />
 ## 🚀 Quick Deployment (Add Repository)
 
 Equip your Void Linux system with this repository to install and update packages directly via `xbps`:

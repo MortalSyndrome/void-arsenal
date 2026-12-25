@@ -28,6 +28,7 @@
 </div>
 
 ---
+<img src="./b1.png" alt="void-arsenal logo" width="160" height="160" />
 
 ## 🎯 Mission Briefing
 

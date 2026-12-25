@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./icon.png" alt="" width="160" height="160" />
+<img src="./Green Void Circular Emblem.png" alt="" width="160" height="160" />
 
 
   <h1>⚡ VOID ARSENAL ⚡</h1>

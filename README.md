@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="./logo.svg" alt="void-arsenal logo" width="160" height="160" />
+  <img src="logo.svg" alt="void-arsenal logo" width="160" height="160" />
 
   <h1>⚡ VOID ARSENAL ⚡</h1>
 
